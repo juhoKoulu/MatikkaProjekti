@@ -28,8 +28,6 @@ def suodata(data, fs, alaraja, ylaraja):
     b, a = butter(3, rajat, btype="bandpass")
     return filtfilt(b, a, data)
 
-peruspolku = Path(__file__).parent / "data"
-
 kiihtyvyys = pd.read_csv("https://raw.githubusercontent.com/juhoKoulu/MatikkaProjekti/refs/heads/master/data/Linear%20Acceleration.csv")
 sijainti = pd.read_csv("https://raw.githubusercontent.com/juhoKoulu/MatikkaProjekti/refs/heads/master/data/Location.csv")
 
